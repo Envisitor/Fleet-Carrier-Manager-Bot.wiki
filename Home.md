@@ -1,5 +1,10 @@
 # Welcome to the Fleet-Carrier-Manager-Bot wiki!
 
+## Introduction
+The bot is used to keep track of the status of the flying commanders.
+The bot creates roles, which the server members can assign to themselves by command.
+If an overview (number of role members, list of role members, etc.) is retrieved, only the freely available information is retrieved from the server.
+No data is stored.
 
 ## Commands
 The bot accepts the following commands:
