@@ -1,5 +1,7 @@
 # Welcome to the Fleet-Carrier-Manager-Bot wiki!
 
+
+## Commands
 The bot accepts the following commands:
 
 * `!!setup`: The server-owner can use this command to setup the necessary roles.
