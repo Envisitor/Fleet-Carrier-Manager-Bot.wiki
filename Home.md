@@ -1,4 +1,4 @@
-Welcome to the Fleet-Carrier-Manager-Bot wiki!
+# Welcome to the Fleet-Carrier-Manager-Bot wiki!
 
 The bot accepts the following commands:
 
