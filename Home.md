@@ -17,5 +17,5 @@ The bot accepts the following commands:
 * `!!list`: Without any further arguments this command returns a list of all roles created by the bot and the amount of members which have these roles.
 If you add the name of a role created by the bot the command returns a list of members who have the given role.
 
-You find further information regarding the commands and roles on the related pages of this wiki.
+You find further information regarding the commands and roles on the related page(s) of this wiki.
 
