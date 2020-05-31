@@ -1,7 +1,7 @@
 # Roles
 
 ### Participant
-Every member who uses the `!!part`- or `!!participate`-command get this role.
+Every member who use the `!!part`- or `!!participate`-command get this role.
 
 ### Docked
 Members assign themself this role by using the `!!docked`-command to show that they docked and ready for the next jump.
